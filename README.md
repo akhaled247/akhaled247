@@ -1,7 +1,7 @@
 # Hi, I'm Abdullah Khaled, an engineering student and builder with experience in robotics, hardware prototyping, and full-stack development.
 ## Connect
 
-[![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-888?style=for-the-badge&logo=browser)](https://akhaled247.github.io/)
+[![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-888?style=for-the-badge&logo=browser)](https://www.aakhaled.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/akhaled247)
 [![Email](https://img.shields.io/badge/Email-DDD?style=for-the-badge&logo=gmail)](mailto:me@aakhaled.com)
 ## About Me
